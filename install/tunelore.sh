@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # =============================================================================
 #  🎵 Tunelore – One-Click-Installer (Proxmox VE)
-#  https://github.com/HatchetMan111/Tunelore-Proxmox
+#  https://github.com/HatchetMan111/TuneloreServer
 #
 #  Erstellt einen unprivilegierten LXC-Container und installiert darin
 #  Tunelore (https://github.com/xinput/tunelore): einen Self-Hosted
@@ -22,7 +22,7 @@
 #  aus dem LAN/Internet braucht es HTTPS (Reverse-Proxy mit Domain, siehe README).
 #
 #  Installation (auf dem Proxmox-Host als root):
-#    bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/Tunelore-Proxmox/main/install/tunelore.sh)"
+#    bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/TuneloreServer/main/install/tunelore.sh)"
 #  (Das --no-cache --no-cookies beugt einem STALE wget-Cache vor. INSTALLER_VERSION
 #   am Anfang der Ausgabe zeigt, welchen Stand man wirklich erwischt hat.)
 #
@@ -85,7 +85,7 @@ LOG_FILE="/tmp/${APP_NAME}-installer-$(date +%Y%m%d-%H%M%S).log"
 # Der fertige Einzeiler für Hinweise/Fehlerausgaben – exakt kopierbar (Optionen
 # hinter dem schließenden Anführungszeichen; der Installer erkennt sie via $0-Fallback)
 # shellcheck disable=SC2016  # Absicht: Literal, das zum Ausgeben gedacht ist
-ONE_LINER='bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/Tunelore-Proxmox/main/install/tunelore.sh)"'
+ONE_LINER='bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/TuneloreServer/main/install/tunelore.sh)"'
 
 # ── Farben & Logging ───────────────────────────────────────────────────────
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'
@@ -456,7 +456,7 @@ print_help() {
     cat <<'EOF'
 🎵 Tunelore – Proxmox-Installer (Spotify-Begleiter: Stats, Release-Radar, Konzerte)
 
-Installation:   bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/Tunelore-Proxmox/main/install/tunelore.sh)"
+Installation:   bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/TuneloreServer/main/install/tunelore.sh)"
 
 Optionen (hinter dem schließenden Anführungszeichen anhängen, z. B. ... " --id 210):
   --id ID              Container-ID (Default: nächste freie ab 200)

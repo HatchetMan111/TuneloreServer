@@ -13,7 +13,7 @@ mit eigenem Spotify-Login.
 ## Installation (Einzeiler, auf dem Proxmox-Host als root)
 
 ```bash
-bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/Tunelore-Proxmox/main/install/tunelore.sh)"
+bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/TuneloreServer/main/install/tunelore.sh)"
 ```
 
 Das Script:
@@ -182,7 +182,7 @@ oder `pct resize <CT> rootfs +5G` nachziehen.
 ## Update
 
 ```bash
-bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/Tunelore-Proxmox/main/install/tunelore.sh)" --update
+bash -c "$(wget --no-cache --no-cookies --header="Cache-Control: no-cache" -qLO - https://raw.githubusercontent.com/HatchetMan111/TuneloreServer/main/install/tunelore.sh)" --update
 ```
 
 - holt die aktuelle GitHub-Release-Version und zieht die neuen Images (oder mit

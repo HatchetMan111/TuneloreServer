@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-#  🧪 Tunelore-Proxmox – Mock-Harness
+#  🧪 TuneloreServer – Mock-Harness
 #  Testet install/tunelore.sh End-to-End gegen gemockte Proxmox-/Docker-Umgebung:
 #   - `unshare -rm` mappt den Harness-User auf root (EUID-Prüfung des Scripts)
 #   - pct/pveam/curl/apt/docker/systemctl/ip/hostname/getent/uname als Mocks (Fakebin)
@@ -579,7 +579,7 @@ UNIT_PATH="$MK/etc/systemd/system/tunelore.service"
 SYNC_PATH="$MK/opt/tunelore/sync-endpoints.sh"
 
 echo "════════════════════════════════════════════════════════════"
-echo " 🧪 Tunelore-Proxmox Harness – $(date +%H:%M:%S)"
+echo " 🧪 TuneloreServer Harness – $(date +%H:%M:%S)"
 echo "════════════════════════════════════════════════════════════"
 
 # ════════════════ A. Argumente & Grundlagen ════════════════
