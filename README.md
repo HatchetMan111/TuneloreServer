@@ -260,6 +260,14 @@ Mongo-Dateien liegen als Bind-Mount unter `/opt/tunelore/tunelore_db` (klassisch
   verschieden sein; nach Änderung per `--update` die Endpunkte in `.env`
   aktualisieren (bei Default-IP-Modus passiert das automatisch).
 
+## Getestet
+
+Live-Lauf auf Proxmox VE 9.1.1 (unprivilegiertes Debian-13-LXC, x86_64, Intel Celeron J4105 ohne AVX):
+One-Liner-Installation erfolgreich (AVX-Erkennung wählte `mongo:4.4`, Pin `v0.1.109`), `--status`,
+`--update`, Browser-Aufruf der Login-Seite, Mongo-Backup und `pct reboot` (Service, Container und
+Endpunkte kamen selbstständig wieder hoch) geprüft. Der Spotify-Login selbst wurde nicht getestet –
+dafür fehlen Client-ID/Secret und ein HTTPS-Redirect-Proxy.
+
 ## Lizenz
 
 Der Installer steht unter MIT (siehe `LICENSE`). Das deployte Projekt **Tunelore**
